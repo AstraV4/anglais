@@ -1,8 +1,8 @@
 {
   "name": "phrase-anglais",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "Phrasé : apprendre l'anglais avec de vraies phrases, du niveau A1 au C2",
+  "description": "Tournure : apprendre l'anglais en jouant, du niveau A1 au C2, avec comptes et progression sauvegardée",
   "main": "server.js",
   "scripts": { "start": "node server.js" },
   "engines": { "node": ">=18" }
